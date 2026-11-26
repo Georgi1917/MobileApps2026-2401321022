@@ -13,4 +13,6 @@
     <color name="card_tasks">#273063</color>
     <color name="card_exams">#5C2A33</color>
     <color name="card_schedule">#1F4A33</color>
+
+    <color name="surface_container">#24232A</color>
 </resources>

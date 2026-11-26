@@ -2,19 +2,23 @@
 <resources>
     <color name="primary">#4F6BED</color>
     <color name="on_primary">#FFFFFF</color>
-    <color name="primary_container">#DDE3FF</color>
+    <color name="primary_container">#E3E8FF</color>
     <color name="on_primary_container">#0B1B5C</color>
 
-    <color name="planner_background">#F7F8FC</color>
+    <color name="planner_background">#FFFFFF</color>
     <color name="planner_surface">#FFFFFF</color>
-    <color name="planner_text">#1B1B1F</color>
+    <color name="planner_text">#17181C</color>
     <color name="planner_text_secondary">#5B5D6B</color>
 
-    <!-- Dashboard card colors -->
-    <color name="card_tasks">#E3E8FF</color>
-    <color name="card_exams">#FFE3E6</color>
-    <color name="card_schedule">#DFF5E8</color>
+    <!-- Bottom bar, dialogs and other Material surfaces -->
+    <color name="surface_container">#F3F5FF</color>
 
+    <!-- Dashboard card colors -->
+    <color name="card_tasks">#E6EBFF</color>
+    <color name="card_exams">#FFE6E9</color>
+    <color name="card_schedule">#E2F7EA</color>
+
+    <!-- Priority colors -->
     <color name="priority_high">#E53935</color>
     <color name="priority_medium">#FB8C00</color>
     <color name="priority_low">#43A047</color>
