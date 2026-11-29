@@ -147,7 +147,6 @@
     <!-- QR codes -->
     <string name="share_task_qr">Share Task as QR</string>
     <string name="qr_screen_title">Task QR code</string>
-    <string name="qr_hint">On the other phone, open Tasks and tap “Scan QR”.</string>
     <string name="qr_error_too_long">This task is too long for a QR code. Try a shorter description.</string>
     <string name="scan_qr">Scan QR</string>
     <string name="scan_prompt">Point the camera at a Student Planner task QR code</string>

@@ -74,12 +74,5 @@
             android:text="@string/qr_error_too_long"
             android:textColor="@color/priority_high"
             android:visibility="gone" />
-
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="16dp"
-            android:text="@string/qr_hint"
-            android:textColor="@color/planner_text_secondary" />
     </LinearLayout>
 </ScrollView>
